@@ -1,46 +1,170 @@
-<img src="bilder/symbol.png" width="96" alt="Foyerr">
+<p align="center">
+  <img src="bilder/banner.png" alt="Foyerr: Dein Seerr, schön gemacht. Für Handy, Tablet und PC" width="100%">
+</p>
 
-# Foyerr
+<p align="center">
+  <a href="https://github.com/CrazyGoGo42/foyerr/releases"><img src="https://img.shields.io/github/v/release/CrazyGoGo42/foyerr?style=for-the-badge&label=Version&color=7FE3B8&labelColor=0A2226" alt="Neueste Version"></a>
+  <img src="https://img.shields.io/badge/Android-ab%208-FF8A70?style=for-the-badge&labelColor=0A2226&logo=android&logoColor=white" alt="Android ab Version 8">
+  <img src="https://img.shields.io/badge/Ubuntu-24.04-FFD968?style=for-the-badge&labelColor=0A2226&logo=ubuntu&logoColor=white" alt="Ubuntu 24.04">
+  <img src="https://img.shields.io/badge/Sprache-Deutsch-8FD0FF?style=for-the-badge&labelColor=0A2226" alt="Sprache: Deutsch">
+</p>
 
-Eine schlanke App für deinen eigenen [Seerr](https://docs.seerr.dev)-Server, für Android und Linux. Inoffiziell, gehört nicht zum Seerr-Projekt.
+<p align="center">
+  <b><a href="#-herunterladen">Herunterladen</a></b> ·
+  <a href="#-das-kann-foyerr">Funktionen</a> ·
+  <a href="#-so-sieht-es-aus">Bilder</a> ·
+  <a href="#-in-drei-schritten-loslegen">Loslegen</a> ·
+  <a href="#-häufige-fragen">Fragen</a>
+</p>
 
-![Startseite](bilder/start.png)
+---
 
-## Herunterladen
+## 👋 Was ist Foyerr?
 
-Alles liegt unter [Releases](https://github.com/CrazyGoGo42/foyerr/releases/latest).
+Du hast zu Hause einen eigenen Medienserver und nutzt [Seerr](https://docs.seerr.dev), damit sich Familie und Freunde Filme und Serien wünschen können? **Foyerr ist die App dazu.**
 
-| Gerät | Datei |
-|---|---|
-| Android 8 oder neuer | `foyerr.apk` |
-| Ubuntu 24.04 (Intel/AMD, 64 Bit) | `foyerr.deb` |
+Stöbern, einen Film antippen, „Anfragen“ drücken, fertig. Und wenn du den Server verwaltest, gibst du Wünsche mit einem Tipp frei.
 
-**Android:** Datei öffnen und die Installation erlauben.
+> [!NOTE]
+> Foyerr braucht einen eigenen Seerr-Server. Die App bringt selbst keine Filme mit und spielt auch keine ab.
+> Zum Umsehen geht es ohne: **„Erst mal ohne Server umsehen“** startet eine Demo mit erfundenen Titeln.
 
-**Ubuntu:**
-
-```bash
-sudo apt install ./foyerr.deb
-```
-
-Unter Ubuntu meldet Foyerr neue Versionen selbst und installiert sie nach deinem Passwort. Angenommen werden nur unterschriebene Pakete. Die Android-Version aktualisierst du von Hand.
-
-## Was die App kann
-
-- Filme und Serien entdecken, suchen und bei Seerr anfragen
-- Anfragen genehmigen, ablehnen und verfolgen
-- Merkliste, Probleme, Benutzer und Kontingente
-- Auf einen Blick sehen, ob Seerr und dein qBittorrent laufen
-- Anmelden mit Jellyfin, Emby, Plex, Seerr-Konto oder API-Schlüssel
-- Dunkel, schwarz oder hell, mit breiter Ansicht für Tablet und PC
-
-Du brauchst einen eigenen Seerr-Server. Zum Umsehen geht es auch ohne: „Erst mal ohne Server umsehen“ startet eine Demo mit erfundenen Titeln.
+## ✨ Das kann Foyerr
 
 | | |
 |---|---|
-| ![Suche](bilder/suche.png) | ![Titel](bilder/titel.png) |
-| ![Anfragen](bilder/anfragen.png) | ![Profil](bilder/profil.png) |
+| 🍿 **Entdecken** | Trends, Neues in deiner Mediathek, Genres, Streaming-Anbieter und Sender |
+| 🔎 **Suchen** | Filme, Serien und Personen, mit Filtern |
+| 🎟️ **Anfragen** | Ganze Filme oder einzelne Staffeln, in HD oder 4K |
+| ✅ **Entscheiden** | Wünsche von anderen freigeben oder ablehnen |
+| 🔖 **Merken** | Eine Merkliste, die dir zeigt, was du schon schauen kannst |
+| 🔔 **Bescheid wissen** | Eine Mitteilung, wenn ein Titel fertig ist oder sich jemand etwas wünscht |
+| 🟢 **Den Überblick behalten** | Auf einen Blick sehen, ob Seerr und dein qBittorrent laufen |
+| 🎨 **Wohlfühlen** | Dunkel, schwarz oder hell, am Handy genauso wie auf dem großen Bildschirm |
 
-## Rechtliches
+## 📸 So sieht es aus
 
-Filmdaten und Bilder stammen von TMDB. Die App wird von TMDB weder unterstützt noch geprüft. Die Schrift Sofia Sans steht unter der [OFL](licenses/SofiaSans-OFL.txt). Der Quellcode ist nicht Teil dieses Repositorys.
+### Startseite
+
+Was gerade beliebt ist, was neu in deiner Mediathek liegt und was bald startet.
+
+<img src="bilder/start.png" alt="Startseite mit großem Titelbild und dem Knopf Anfragen" width="100%">
+
+### Alles zu einem Titel
+
+Bewertungen, Besetzung, Erscheinungsdaten und worum es geht. Der Knopf zum Anfragen ist immer gleich da.
+
+<img src="bilder/titel.png" alt="Seite eines Films mit Plakat, Bewertungen und Besetzung" width="100%">
+
+### Suche und Merkliste
+
+<table>
+  <tr>
+    <td width="50%"><img src="bilder/suche.png" alt="Suche mit vielen bunten Plakaten"></td>
+    <td width="50%"><img src="bilder/merkliste.png" alt="Merkliste mit gespeicherten Titeln"></td>
+  </tr>
+  <tr>
+    <td align="center">Die kleinen Zeichen zeigen, was schon da ist oder gerade lädt.</td>
+    <td align="center">Was du dir gemerkt hast und heute Abend schauen kannst.</td>
+  </tr>
+</table>
+
+### Anfragen und Profil
+
+<table>
+  <tr>
+    <td width="50%"><img src="bilder/anfragen.png" alt="Offene Anfragen mit Knöpfen zum Freigeben und Ablehnen"></td>
+    <td width="50%"><img src="bilder/profil.png" alt="Profil mit Kontingent und Status von Seerr und qBittorrent"></td>
+  </tr>
+  <tr>
+    <td align="center">Haken heißt ja, Kreuz heißt nein.</td>
+    <td align="center">Wie viel du noch anfragen darfst und ob alles läuft.</td>
+  </tr>
+</table>
+
+### Am Handy
+
+<p align="center"><img src="bilder/handy.png" alt="Foyerr am Handy" width="300"></p>
+
+<sub>Alle Filme, Plakate und Personen auf den Bildern sind erfunden und stammen aus der Demo.</sub>
+
+## 📦 Herunterladen
+
+Alle Dateien liegen unter **[Releases](https://github.com/CrazyGoGo42/foyerr/releases)**.
+
+| Gerät | Datei | Neue Versionen |
+|---|---|---|
+| 📱 Android 8 oder neuer, Handy und Tablet | `foyerr.apk` | von Hand hier laden |
+| 🐧 Ubuntu 24.04, Intel oder AMD | `foyerr.deb` | meldet die App selbst |
+
+<details>
+<summary><b>📱 So installierst du es auf Android</b></summary>
+
+1. Lade `foyerr.apk` auf dein Gerät und öffne die Datei.
+2. Android fragt, ob du Apps aus dieser Quelle erlauben möchtest. Stimm zu.
+3. Tipp auf „Installieren“.
+
+</details>
+
+<details>
+<summary><b>🐧 So installierst du es auf Ubuntu</b></summary>
+
+1. Lade `foyerr.deb` herunter. Die Datei landet im Ordner „Downloads“.
+2. Öffne das Terminal mit `Strg + Alt + T` und gib ein:
+
+   ```bash
+   sudo apt install ~/Downloads/foyerr.deb
+   ```
+
+3. Danach findest du Foyerr in der App-Übersicht.
+
+Wieder entfernen: `sudo apt remove foyerr`
+
+</details>
+
+## 🚀 In drei Schritten loslegen
+
+1. **Adresse eingeben:** dieselbe, unter der du Seerr im Browser öffnest, zum Beispiel `192.168.178.40:5055`.
+2. **Anmelden:** mit Jellyfin, Emby, Plex oder deinem Seerr-Konto. Ein API-Schlüssel geht auch.
+3. **Stöbern und wünschen** 🍿
+
+Wenn du magst, trägst du im Profil noch dein qBittorrent ein. Dann siehst du dort, ob es läuft.
+
+## 🔒 Deine Daten
+
+- Foyerr spricht direkt mit **deinem** Server. Es gibt kein Foyerr-Konto, keine Werbung und keine Auswertung.
+- Deine Anmeldung liegt verschlüsselt auf deinem Gerät.
+- Bilder kommen von TMDB. Am PC fragt die App außerdem hier bei GitHub nach neuen Versionen, ohne deine Anmeldung mitzuschicken.
+- Am PC installiert Foyerr nur Updates mit der richtigen Unterschrift.
+
+## 💬 Häufige Fragen
+
+<details>
+<summary><b>Kann ich mit Foyerr Filme schauen?</b></summary>
+
+Nein. Foyerr ist zum Entdecken und Anfragen da. Geschaut wird wie gewohnt in Plex, Jellyfin oder Emby.
+</details>
+
+<details>
+<summary><b>Die App findet meinen Server nicht. Was nun?</b></summary>
+
+Schau, ob du die Adresse auf demselben Gerät im Browser öffnen kannst. Eine Adresse wie `192.168…` funktioniert nur im eigenen WLAN.
+</details>
+
+<details>
+<summary><b>Gibt es Foyerr für Windows oder iPhone?</b></summary>
+
+An einer Windows-Version wird gearbeitet. Für das iPhone ist nichts geplant.
+</details>
+
+<details>
+<summary><b>Etwas klappt nicht oder du hast eine Idee?</b></summary>
+
+Schreib es gern unter [Issues](https://github.com/CrazyGoGo42/foyerr/issues). Am besten mit Gerät, Version und dem, was du gerade gemacht hast. Bitte keine Passwörter oder Schlüssel mitschicken.
+</details>
+
+## 📄 Rechtliches
+
+Foyerr ist ein privates, inoffizielles Projekt und gehört nicht zu Seerr, Plex, Jellyfin, Emby oder qBittorrent. Filmdaten und Bilder stammen von TMDB, die App wird von TMDB weder unterstützt noch geprüft. Die Schrift Sofia Sans steht unter der [OFL](licenses/SofiaSans-OFL.txt). Der Quellcode ist nicht Teil dieses Repositorys.
+
+<p align="center"><br><img src="bilder/symbol.png" width="72" alt=""><br><b>Viel Spaß beim Stöbern!</b></p>
