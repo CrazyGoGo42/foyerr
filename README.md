@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="bilder/banner.png" alt="Foyerr: Dein Seerr, schön gemacht. Für Handy, Tablet und PC" width="100%">
+  <img src="bilder/banner.webp" alt="Foyerr: Dein Seerr, schön gemacht. Für Handy, Tablet und PC" width="100%">
 </p>
 
 <p align="center">
@@ -49,20 +49,20 @@ Stöbern, einen Film antippen, „Anfragen“ drücken, fertig. Und wenn du den 
 
 Was gerade beliebt ist, was neu in deiner Mediathek liegt und was bald startet.
 
-<img src="bilder/start.png" alt="Startseite mit großem Titelbild und dem Knopf Anfragen" width="100%">
+<img src="bilder/start.jpg" alt="Startseite mit großem Titelbild und dem Knopf Anfragen" width="100%">
 
 ### Alles zu einem Titel
 
 Bewertungen, Besetzung, Erscheinungsdaten und worum es geht. Der Knopf zum Anfragen ist immer gleich da.
 
-<img src="bilder/titel.png" alt="Seite eines Films mit Plakat, Bewertungen und Besetzung" width="100%">
+<img src="bilder/titel.jpg" alt="Seite eines Films mit Plakat, Bewertungen und Besetzung" width="100%">
 
 ### Suche und Merkliste
 
 <table>
   <tr>
-    <td width="50%"><img src="bilder/suche.png" alt="Suche mit vielen Filmplakaten"></td>
-    <td width="50%"><img src="bilder/merkliste.png" alt="Merkliste mit gespeicherten Titeln"></td>
+    <td width="50%"><img src="bilder/suche.jpg" alt="Suche mit vielen Filmplakaten"></td>
+    <td width="50%"><img src="bilder/merkliste.jpg" alt="Merkliste mit gespeicherten Titeln"></td>
   </tr>
   <tr>
     <td align="center">Die kleinen Zeichen zeigen, was schon da ist oder gerade lädt.</td>
@@ -74,8 +74,8 @@ Bewertungen, Besetzung, Erscheinungsdaten und worum es geht. Der Knopf zum Anfra
 
 <table>
   <tr>
-    <td width="50%"><img src="bilder/anfragen.png" alt="Offene Anfragen mit Knöpfen zum Freigeben und Ablehnen"></td>
-    <td width="50%"><img src="bilder/profil.png" alt="Profil mit Kontingent und Status von Seerr und qBittorrent"></td>
+    <td width="50%"><img src="bilder/anfragen.jpg" alt="Offene Anfragen mit Knöpfen zum Freigeben und Ablehnen"></td>
+    <td width="50%"><img src="bilder/profil.jpg" alt="Profil mit Kontingent und Status von Seerr und qBittorrent"></td>
   </tr>
   <tr>
     <td align="center">Haken heißt ja, Kreuz heißt nein.</td>
@@ -85,9 +85,9 @@ Bewertungen, Besetzung, Erscheinungsdaten und worum es geht. Der Knopf zum Anfra
 
 ### Am Handy
 
-<p align="center"><img src="bilder/handy.png" alt="Foyerr am Handy" width="300"></p>
+<p align="center"><img src="bilder/handy.jpg" alt="Foyerr am Handy" width="300"></p>
 
-<sub>Auf den Bildern sind freie Filme zu sehen, die Namen der Nutzer sind erfunden. Woher die Plakate stammen, steht unter <a href="#-bildnachweise">Bildnachweise</a>.</sub>
+<sub>Echte Bildschirmfotos von Foyerr. Namen, Anfragen und Mediathek darauf sind erfunden. Plakate und Szenenbilder kommen von TMDB, die Rechte liegen bei den jeweiligen Studios.</sub>
 
 ## 📦 Herunterladen
 
@@ -173,16 +173,6 @@ Nein, im Moment nicht.
 
 Schreib es gern unter [Issues](https://github.com/CrazyGoGo42/foyerr/issues). Am besten mit Gerät, Version und dem, was du gerade gemacht hast. Bitte keine Passwörter oder Schlüssel mitschicken.
 </details>
-
-## 🎬 Bildnachweise
-
-Auf den Bildern siehst du Filme, die unter freien Lizenzen stehen. Danke an alle, die sie gemacht haben:
-
-- **[Blender Foundation und Blender Studio](https://studio.blender.org/films/)**, Creative Commons Namensnennung: Elephants Dream, Big Buck Bunny, Sintel, Tears of Steel, Cosmos Laundromat, Caminandes: Llamigos, Spring, Coffee Run, Sprite Fright, Charge
-- **[Sita Sings the Blues](https://www.sitasingstheblues.com/)** von Nina Paley, CC0
-- **Pioneer One** von Josh Bernhard und Bracey Smith, Creative Commons Namensnennung, nicht kommerziell, Weitergabe unter gleichen Bedingungen
-
-Die Bilder wurden über TMDB geladen und in der App zugeschnitten.
 
 ## 📄 Rechtliches
 
