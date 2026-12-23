@@ -6,6 +6,7 @@
   <a href="https://github.com/CrazyGoGo42/foyerr/releases"><img src="https://img.shields.io/github/v/release/CrazyGoGo42/foyerr?style=for-the-badge&label=Version&color=7FE3B8&labelColor=0A2226" alt="Neueste Version"></a>
   <img src="https://img.shields.io/badge/Android-ab%208-FF8A70?style=for-the-badge&labelColor=0A2226&logo=android&logoColor=white" alt="Android ab Version 8">
   <img src="https://img.shields.io/badge/Ubuntu-24.04-FFD968?style=for-the-badge&labelColor=0A2226&logo=ubuntu&logoColor=white" alt="Ubuntu 24.04">
+  <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-B79CFF?style=for-the-badge&labelColor=0A2226" alt="Windows 10 und 11">
   <img src="https://img.shields.io/badge/Sprache-Deutsch-8FD0FF?style=for-the-badge&labelColor=0A2226" alt="Sprache: Deutsch">
 </p>
 
@@ -96,6 +97,7 @@ Alle Dateien liegen unter **[Releases](https://github.com/CrazyGoGo42/foyerr/rel
 |---|---|---|
 | 📱 Android 8 oder neuer, Handy und Tablet | `foyerr.apk` | von Hand hier laden |
 | 🐧 Ubuntu 24.04, Intel oder AMD | `foyerr.deb` | meldet die App selbst |
+| 🪟 Windows 10 und 11, 64 Bit | `foyerr.exe` | meldet die App selbst |
 
 <details>
 <summary><b>📱 So installierst du es auf Android</b></summary>
@@ -119,6 +121,15 @@ Alle Dateien liegen unter **[Releases](https://github.com/CrazyGoGo42/foyerr/rel
 3. Danach findest du Foyerr in der App-Übersicht.
 
 Wieder entfernen: `sudo apt remove foyerr`
+
+</details>
+
+<details>
+<summary><b>🪟 So installierst du es auf Windows</b></summary>
+
+1. Lade `foyerr.exe` herunter und öffne die Datei.
+2. Windows warnt vielleicht vor einem unbekannten Herausgeber, denn Foyerr ist nicht bei Microsoft zertifiziert. Klick auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“.
+3. Danach findest du Foyerr im Startmenü.
 
 </details>
 
@@ -152,9 +163,9 @@ Schau, ob du die Adresse auf demselben Gerät im Browser öffnen kannst. Eine Ad
 </details>
 
 <details>
-<summary><b>Gibt es Foyerr für Windows oder iPhone?</b></summary>
+<summary><b>Gibt es Foyerr für das iPhone?</b></summary>
 
-An einer Windows-Version wird gearbeitet. Für das iPhone ist nichts geplant.
+Nein, im Moment nicht.
 </details>
 
 <details>
