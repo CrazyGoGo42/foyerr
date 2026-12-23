@@ -61,7 +61,7 @@ Bewertungen, Besetzung, Erscheinungsdaten und worum es geht. Der Knopf zum Anfra
 
 <table>
   <tr>
-    <td width="50%"><img src="bilder/suche.png" alt="Suche mit vielen bunten Plakaten"></td>
+    <td width="50%"><img src="bilder/suche.png" alt="Suche mit vielen Filmplakaten"></td>
     <td width="50%"><img src="bilder/merkliste.png" alt="Merkliste mit gespeicherten Titeln"></td>
   </tr>
   <tr>
@@ -87,7 +87,7 @@ Bewertungen, Besetzung, Erscheinungsdaten und worum es geht. Der Knopf zum Anfra
 
 <p align="center"><img src="bilder/handy.png" alt="Foyerr am Handy" width="300"></p>
 
-<sub>Alle Filme, Plakate und Personen auf den Bildern sind erfunden und stammen aus der Demo.</sub>
+<sub>Auf den Bildern sind freie Filme zu sehen, die Namen der Nutzer sind erfunden. Woher die Plakate stammen, steht unter <a href="#-bildnachweise">Bildnachweise</a>.</sub>
 
 ## 📦 Herunterladen
 
@@ -173,6 +173,16 @@ Nein, im Moment nicht.
 
 Schreib es gern unter [Issues](https://github.com/CrazyGoGo42/foyerr/issues). Am besten mit Gerät, Version und dem, was du gerade gemacht hast. Bitte keine Passwörter oder Schlüssel mitschicken.
 </details>
+
+## 🎬 Bildnachweise
+
+Auf den Bildern siehst du Filme, die unter freien Lizenzen stehen. Danke an alle, die sie gemacht haben:
+
+- **[Blender Foundation und Blender Studio](https://studio.blender.org/films/)**, Creative Commons Namensnennung: Elephants Dream, Big Buck Bunny, Sintel, Tears of Steel, Cosmos Laundromat, Caminandes: Llamigos, Spring, Coffee Run, Sprite Fright, Charge
+- **[Sita Sings the Blues](https://www.sitasingstheblues.com/)** von Nina Paley, CC0
+- **Pioneer One** von Josh Bernhard und Bracey Smith, Creative Commons Namensnennung, nicht kommerziell, Weitergabe unter gleichen Bedingungen
+
+Die Bilder wurden über TMDB geladen und in der App zugeschnitten.
 
 ## 📄 Rechtliches
 
