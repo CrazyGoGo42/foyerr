@@ -5,9 +5,10 @@
 <p align="center">
   <a href="https://github.com/CrazyGoGo42/foyerr/releases"><img src="https://img.shields.io/github/v/release/CrazyGoGo42/foyerr?style=for-the-badge&label=Version&color=7FE3B8&labelColor=0A2226" alt="Neueste Version"></a>
   <img src="https://img.shields.io/badge/Android-ab%208-FF8A70?style=for-the-badge&labelColor=0A2226&logo=android&logoColor=white" alt="Android ab Version 8">
+  <img src="https://img.shields.io/badge/Google%20TV-Chromecast-7FE3B8?style=for-the-badge&labelColor=0A2226" alt="Google TV und Chromecast">
   <img src="https://img.shields.io/badge/Ubuntu-24.04-FFD968?style=for-the-badge&labelColor=0A2226&logo=ubuntu&logoColor=white" alt="Ubuntu 24.04">
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-B79CFF?style=for-the-badge&labelColor=0A2226" alt="Windows 10 und 11">
-  <img src="https://img.shields.io/badge/Sprache-Deutsch-8FD0FF?style=for-the-badge&labelColor=0A2226" alt="Sprache: Deutsch">
+  <img src="https://img.shields.io/badge/Sprache-Deutsch%20%2F%20Englisch-8FD0FF?style=for-the-badge&labelColor=0A2226" alt="Sprache: Deutsch und Englisch">
 </p>
 
 <p align="center">
@@ -41,6 +42,9 @@ Stöbern, einen Film antippen, „Anfragen“ drücken, fertig. Und wenn du den 
 | 🔖 **Merken** | Eine Merkliste, die dir zeigt, was du schon schauen kannst |
 | 🔔 **Bescheid wissen** | Eine Mitteilung, wenn ein Titel fertig ist oder sich jemand etwas wünscht |
 | 🟢 **Den Überblick behalten** | Auf einen Blick sehen, ob Seerr und dein qBittorrent laufen |
+| 🏠 **Selbst einrichten** | Reihen auf der Startseite verschieben, ausblenden und eigene anlegen |
+| 📺 **Auf dem Fernseher** | Alles geht mit der Fernbedienung |
+| 🌍 **Zwei Sprachen** | Deutsch und Englisch |
 | 🎨 **Wohlfühlen** | Dunkel, schwarz oder hell, am Handy genauso wie auf dem großen Bildschirm |
 
 ## 📸 So sieht es aus
@@ -96,6 +100,7 @@ Alle Dateien liegen unter **[Releases](https://github.com/CrazyGoGo42/foyerr/rel
 | Gerät | Datei | Neue Versionen |
 |---|---|---|
 | 📱 Android 8 oder neuer, Handy und Tablet | `foyerr.apk` | von Hand hier laden |
+| 📺 Chromecast mit Google TV | `foyerr-chromecast.apk` | von Hand hier laden |
 | 🐧 Ubuntu 24.04, Intel oder AMD | `foyerr.deb` | meldet die App selbst |
 | 🪟 Windows 10 und 11, 64 Bit | `foyerr.exe` | meldet die App selbst |
 
@@ -105,6 +110,16 @@ Alle Dateien liegen unter **[Releases](https://github.com/CrazyGoGo42/foyerr/rel
 1. Lade `foyerr.apk` auf dein Gerät und öffne die Datei.
 2. Android fragt, ob du Apps aus dieser Quelle erlauben möchtest. Stimm zu.
 3. Tipp auf „Installieren“.
+
+</details>
+
+<details>
+<summary><b>📺 So installierst du es auf dem Chromecast</b></summary>
+
+1. Lade `foyerr-chromecast.apk` auf dein Handy oder deinen PC.
+2. Bring die Datei auf den Chromecast, zum Beispiel mit einer App zum Senden von Dateien an den Fernseher oder über einen Dateimanager.
+3. Öffne sie dort im Dateimanager. Google TV fragt, ob er Apps installieren darf. Stimm zu und wähle „Installieren“.
+4. Danach steht Foyerr bei deinen Apps.
 
 </details>
 
